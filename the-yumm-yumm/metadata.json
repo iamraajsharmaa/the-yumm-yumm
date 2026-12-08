@@ -1,0 +1,6 @@
+{
+  "name": "The Yumm Yumm",
+  "description": "Pure-Veg Tandoor, Wok & North Indian Kitchen in Katwaria Sarai, New Delhi. Order online for Dine-In, Takeaway, or Local Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
